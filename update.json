@@ -1,6 +1,6 @@
 {
-    "version": "2.0.1.30",
-    "url": "https://github.com/weltonjbp/WinTech-Downloads/releases/download/2.0.1.30/WinTech_Ultimate.exe",
-    "sha256": "595d39624711551ec7d308abd81d62882ec688d2d089b05710e232122687ae69",
+    "version": "2.0.1.31",
+    "url": "https://github.com/weltonjbp/WinTech-Downloads/releases/download/2.0.1.31/WinTech_Ultimate.exe",
+    "sha256": "2f0ac0cd159e891d4ffe21084f0c03570dfbd1862fcf9648df6361fd85946a56",
     "changelog": "- Nova funcionalidade adicionada.\n- Correção de bugs de performance."
 }
